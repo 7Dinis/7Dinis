@@ -50,8 +50,8 @@
 
 ###
 
-<div data-importer="border">
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=blur&height=100&section=header&reversal=false&text=Almeno%20ci%20abbiamo%20provato!&fontSize=50&fontColor=0e4429&fontAlign=50&fontAlignY=50&stroke=-&animation=scaleIn&descSize=20&descAlign=50&descAlignY=50&textBg=false&color=undefined"  />
+<div data-importer="border" align="center">
+  <img src="https://capsule-render.vercel.app/api?type=blur&height=100&section=header&reversal=false&text=Almeno%20ci%20abbiamo%20provato!&fontSize=50&fontColor=0e4429&fontAlign=50&fontAlignY=50&stroke=-&animation=scaleIn&descSize=20&descAlign=50&descAlignY=50&textBg=false&color=undefined" alt="Almeno ci abbiamo provato!" />
 </div>
 
 ###
